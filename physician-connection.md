@@ -8,7 +8,7 @@ This is not a simple scheduling interface — it is a system for **rep–practic
 
 Practices operate through **practice administrators** and **physicians**, while **super-admin tooling** supports onboarding, integrations, and operational oversight.
 
-I contributed during the phase where PC moved from **incomplete workflows and fragile hosting** to **MVP-ready, launchable software** — the point where the system could be used by **real physician offices**, not just internal testers.
+I contributed during the phase where PC moved from **incomplete workflows and fragile hosting** to **launchable software** — the point where the system could be used by **real physician offices**, not just internal testers.
 
 **Code and history:** Work began in a private organization repository and continues in a private repository on my GitHub. This write-up is non-proprietary and focuses on system design and engineering decisions.
 
@@ -195,7 +195,7 @@ The system transitioned from:
 
 to:
 
-> stable, observable, and ready for controlled beta  
+> stable, observable, and ready  
 
 ---
 

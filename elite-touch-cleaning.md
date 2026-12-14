@@ -9,7 +9,7 @@ Elite Touch Cleaning Services needed more than a contact form. Cape Fear Web Co 
 
 A separate **read-only HubSpot forensic audit** mapped CRM risk before any destructive cleanup.
 
-This write-up reflects **current shipped maturity** (not the earlier shared-password MVP framing). Credentials, tenant data, and private commercial terms are excluded.
+This write-up reflects **current shipped maturity** (not the earlier shared-password framing). Credentials, tenant data, and private commercial terms are excluded.
 
 **Private repos:** `elite-touch-proposals`, `elite-touch-client-portal`.
 

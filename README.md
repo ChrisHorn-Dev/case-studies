@@ -2,7 +2,7 @@
 
 Architecture write-ups for software I've built and shipped. Source code for many projects is private, so these focus on what the system does, how it's built, what was hard, and what tradeoffs were made — not proprietary implementation details.
 
-**Portfolio:** [capefearweb.co](https://www.capefearweb.co) · **Architecture portfolio:** [chrisos.dev](https://chrisos.dev) · **GitHub:** [@ChrisHorn-Dev](https://github.com/ChrisHorn-Dev)
+**Portfolio:** [capefearweb.co](https://www.capefearweb.co) · **GitHub:** [@ChrisHorn-Dev](https://github.com/ChrisHorn-Dev)
 
 ---
 
@@ -52,21 +52,11 @@ Live site: [capefearweb.co](https://capefearweb.co)
 
 ---
 
-### [Media Authenticity API](./media-auth-api.md)
-
-Signed image analysis with a verification endpoint — explore tamper-evident authenticity results instead of opaque model scores.
-
-**Stack:** Next.js API · TypeScript · Hugging Face · Vitest
-
-Repo: [media-auth-api](https://github.com/ChrisHorn-Dev/media-auth-api)
-
----
-
 ## Private work (portfolio only)
 
-These appear in [chrisos.dev](https://chrisos.dev) but do not have finished long-form public case studies yet:
+These do not have finished long-form public case studies yet:
 
-- **Remember Me** — consumer MVP for reminders and wishlists (private repo)
+- **Remember Me** — reminders and wishlists (private repo)
 
 Regen Profits now has a short public write-up: [regen-profits.md](./regen-profits.md).
 
